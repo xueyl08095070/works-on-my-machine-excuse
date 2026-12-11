@@ -8,6 +8,12 @@ One-line excuse for "it works on my machine" (156 characters), written to /outpu
 
 > It works on my machine — it cached the fixed API six days ago, so at 3:07 a.m. production introduced my manager to the unfixed one, live on the demo screen.
 
+## Why this excuse
+
+The brief rewards specificity: exactly what differed (a six-day-old cached
+API), an exact time (3:07 a.m.), and a named witness (my manager, live on
+the demo screen). The punchline is saved for the last three words.
+
 ## Run it
 
 ```sh
